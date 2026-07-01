@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Order - Sweet Treats Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="nav-logo">🍰 Sweet Treats</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="order.html" class="active">Order</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1>Place Your Order</h1>
+
+  <div class="form-container">
+    <form action="#" method="POST">
+      <div class="form-group">
+        <label for="customer_name">Name:</label>
+        <input type="text" id="customer_name" name="customer_name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="dessert_choice">Dessert Choice:</label>
+        <select id="dessert_choice" name="dessert_choice">
+          <option value="donuts">Sprinkles Donuts</option>
+          <option value="milkshake">Chocolate Milkshake/Parfait</option>
+          <option value="cookie">Chocolate Chip Cookies</option>
+          <option value="tart">Berry Cheesecake Tart</option>
+          <option value="cake">Chocolate Cake</option>
+          <option value="cupcake">Mint Cupcakes</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" required>
+      </div>
+
+      <div class="form-group">
+        <label for="delivery_date">Delivery Date:</label>
+        <input type="date" id="delivery_date" name="delivery_date" required>
+      </div>
+
+      <input type="submit" value="Place Order">
+    </form>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 <strong>Sweet Treats Bakery</strong>. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
